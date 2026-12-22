@@ -1,5 +1,7 @@
 # Aurelius World Official Website
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Welcome to the repository for **Aurelius World** — the official website for the **Aurelius Blockchain** and its native cryptocurrency, **Nepheli Coin**. This repository contains all the source code, assets, and configuration files required to host and maintain the site available at [aurelius.world](https://aurelius.world).
 
 ## Table of Contents
@@ -57,3 +59,6 @@ aurelius-world/
 │   └── fonts/              # Fonts for the site (if any)
 ├── README.md               # Documentation for this repository
 
+## License
+
+Copyright (c) 2024-2026 Savvanis Spyros. Licensed under [MITNC-1.0](LICENSE) ("MIT + NO CLAUDE", SPDX `LicenseRef-MITNC-1.0`): the MIT terms for everyone except Anthropic, PBC and its affiliates, which are granted no rights. See [`LICENSE`](LICENSE) for the full text.
